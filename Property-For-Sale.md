@@ -1,0 +1,1 @@
+Looking to list your [property for sale](https://www.salebyhomeowner.com.au/sell-my-place)? Sale by Home Owner Australia offers a hassle-free platform for you to sell your property directly without the need for agents. Save on commission fees and maintain full control of your sale. List your property for sale today with us and connect directly with interested buyers!
